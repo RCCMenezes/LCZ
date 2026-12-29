@@ -1,0 +1,11 @@
+# Resultados e recortes gerados pela aplicação
+outputs/
+cache/
+LCZ4r_output/
+
+__pycache__/
+*.pyc
+.venv/
+.env
+.Rhistory
+.RData
